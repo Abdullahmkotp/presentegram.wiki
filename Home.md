@@ -22,21 +22,3 @@
 
 ***
 ![home](https://drive.google.com/file/d/1YbXlPlWyvycmYZu_L5NUFndEjsxACr1X/view?usp=sharing)
-
-***
-![](https://drive.google.com/file/d/1hgvXZbH1ydwqMppzz19lGp23OGmwdnWQ/view?usp=sharing)
-
-***
-![](https://drive.google.com/file/d/16joqBq8Tv2EWa7jgQyIA6YfcBipNnNoo/view?usp=sharing)
-
-***
-![](https://drive.google.com/file/d/1jSZBd5EDGPiEVOJXAc08UKbBHW7MIY8h/view?usp=sharing)
-
-***
-![](https://drive.google.com/file/d/1-7ZwaZSLLs_NsXVd6IbiRNdboN2I5Ywv/view?usp=sharing)
-
-***
-![](https://drive.google.com/file/d/1x65utUQtZKPvJrWSwR26q1l70LWLJa_u/view?usp=sharing)
-
-***
-![](https://drive.google.com/file/d/1muZUti-XsopokEQ0J8bFeKhLOkNfWosI/view?usp=sharing)
