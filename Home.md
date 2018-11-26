@@ -19,4 +19,4 @@
 * colorseekbar to modify prompter font.
 
 # Screenshots
-![](https://drive.google.com/file/d/1YbXlPlWyvycmYZu_L5NUFndEjsxACr1X/view?usp=sharing)
+https://drive.google.com/file/d/1YbXlPlWyvycmYZu_L5NUFndEjsxACr1X/view?usp=sharing
